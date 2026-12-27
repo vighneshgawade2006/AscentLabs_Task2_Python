@@ -39,11 +39,10 @@ while True:
             print("Longest title is:", longest)
 
     elif opt == "6":
-       print ("Songs:",songs)
-
-    elif opt == "7":
-      print("bye!")
-      break
+         print ("Goodbye")
+       break
+    else:
+       print("invalid option. Try again")
    
          
     
